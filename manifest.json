@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "StartPage Dashboard",
+  "version": "1.0.0",
+  "description": "Персональная новая вкладка с часами, погодой, задачами, таймером Фокус, закладками и акциями.",
+  "chrome_url_overrides": {
+    "newtab": "StartPage-dashboard-v2.html"
+  }
+}
