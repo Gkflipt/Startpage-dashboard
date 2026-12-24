@@ -1,32 +1,26 @@
-# StartPage Dashboard
+StartPage Dashboard
+A new tab page that's nice to look at. Clock, weather, tasks and your favorite sites, all on one screen in a Glassmorphism style. Works in Chrome, Edge, Yandex Browser and Brave.
 
-Новая вкладка, на которую приятно смотреть. Часы, погода, задачи и любимые сайты собраны на одном экране в стиле Glassmorphism («матовое стекло»). Работает в Chrome, Edge, Яндекс Браузере и Brave.
-
-## Что внутри
-
-- **Часы и календарь.** Подробный аналоговый циферблат, крупное цифровое время с секундами, дата и текущий месяц.
-- **Поиск в Google.** Нажмите `/` или `Ctrl+K` и сразу печатайте.
-- **Погода.** Объёмные иконки и выбор города. Данные берутся из Open-Meteo, API-ключ не нужен.
-- **Таймер «Фокус».** 15, 25 или 45 минут, в конце прозвучит сигнал.
-- **Задачи и заметки.** Сохраняются сами.
-- **Избранное.** Ваши сайты в виде круглых значков, список можно менять.
-- **Акции США.** Оформлены в духе Apple Stocks.
-- **Настройка под себя.** Тёмная и светлая темы, 4 фона, виджеты можно перетаскивать и менять в размере. Настройки можно сохранить в JSON и перенести на другой компьютер.
-
-## Установка (около минуты)
-
-1. Нажмите зелёную кнопку **Code → Download ZIP** и распакуйте архив.
-2. Откройте страницу расширений:
-   - Chrome: `chrome://extensions`
-   - Edge: `edge://extensions`
-   - Яндекс Браузер: `browser://extensions`
-   - Brave: `brave://extensions`
-3. Включите **Режим разработчика** (Developer mode) в правом верхнем углу.
-4. Нажмите **Загрузить распакованное расширение** (Load unpacked).
-5. Выберите папку, в которой лежит `manifest.json`.
-6. Откройте новую вкладку (`Ctrl+T` / `Cmd+T`). Готово!
-
-## Файлы проекта
-
-- `manifest.json`: настройки расширения (Manifest V3)
-- `StartPage-dashboard-v2.html`: сама страница новой вкладки
+Features
+Clock and calendar. A detailed analog dial, large digital time with seconds, the date and the current month.
+Google search. Press / or Ctrl+K and start typing.
+Weather. 3D-style icons and a choice of city. Powered by Open-Meteo, no API key needed.
+Focus timer. 15, 25 or 45 minutes, with a sound when time is up.
+Tasks and notes. Saved automatically.
+Favorites. Your sites as round icons, fully editable.
+US stocks. Styled after Apple Stocks.
+Customization. Dark and light themes, 4 background palettes, draggable and resizable widgets. Export and import your settings as JSON.
+Installation (about a minute)
+Click the green Code → Download ZIP button and unzip the archive.
+Open the extensions page:
+Chrome: chrome://extensions
+Edge: edge://extensions
+Yandex Browser: browser://extensions
+Brave: brave://extensions
+Turn on Developer mode in the top right corner.
+Click Load unpacked.
+Select the folder that contains manifest.json.
+Open a new tab (Ctrl+T / Cmd+T). Done!
+Project files
+manifest.json: extension configuration (Manifest V3)
+StartPage-dashboard-v2.html: the new tab page itself
