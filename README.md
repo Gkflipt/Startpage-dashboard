@@ -65,3 +65,7 @@ Before reinstalling or clearing browser data, save your settings via **+ Widgets
 To review the code in this repository, you only need to open the files in any text editor. The extension has no background service and no access to all websites: network permissions are limited to Open-Meteo and Yahoo Finance, and history access is requested separately.
 
 Official instructions: [loading an extension from a folder](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world/#load-an-unpacked-extension), [hiding the bottom bar in Chrome](https://support.google.com/chrome/answer/11032183), [Chrome History API](https://developer.chrome.com/docs/extensions/reference/api/history).
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/2982985f-6d3c-4fc3-b98f-70d2ef68f6d1" />
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/4c0e9bbe-900a-448c-8ebd-752a78c83cc0" />
+
+
