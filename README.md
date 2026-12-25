@@ -1,26 +1,66 @@
-StartPage Dashboard
-A new tab page that's nice to look at. Clock, weather, tasks and your favorite sites, all on one screen in a Glassmorphism style. Works in Chrome, Edge, Yandex Browser and Brave.
+# StartPage Dashboard
 
-Features
-Clock and calendar. A detailed analog dial, large digital time with seconds, the date and the current month.
-Google search. Press / or Ctrl+K and start typing.
-Weather. 3D-style icons and a choice of city. Powered by Open-Meteo, no API key needed.
-Focus timer. 15, 25 or 45 minutes, with a sound when time is up.
-Tasks and notes. Saved automatically.
-Favorites. Your sites as round icons, fully editable.
-US stocks. Styled after Apple Stocks.
-Customization. Dark and light themes, 4 background palettes, draggable and resizable widgets. Export and import your settings as JSON.
-Installation (about a minute)
-Click the green Code → Download ZIP button and unzip the archive.
-Open the extensions page:
-Chrome: chrome://extensions
-Edge: edge://extensions
-Yandex Browser: browser://extensions
-Brave: brave://extensions
-Turn on Developer mode in the top right corner.
-Click Load unpacked.
-Select the folder that contains manifest.json.
-Open a new tab (Ctrl+T / Cmd+T). Done!
-Project files
-manifest.json: extension configuration (Manifest V3)
-StartPage-dashboard-v2.html: the new tab page itself
+Новая вкладка для Google Chrome: часы, дата, поиск Google с подсказками из истории, закладки, задачи, заметка, погода и акции США. Виджеты можно скрывать, переставлять и менять по размеру. Есть светлая и тёмная темы.
+
+Это расширение Manifest V3. Оно работает прямо из файлов репозитория: сборка, Node.js и установка пакетов не нужны.
+
+## Установка в Google Chrome
+
+1. Откройте страницу репозитория [Startpage-dashboard](https://github.com/Gkflipt/Startpage-dashboard).
+2. Нажмите зелёную кнопку **Code** → **Download ZIP**.
+3. Распакуйте скачанный ZIP в постоянную папку, например `Документы/StartPage`. Не оставляйте расширение внутри ZIP и не удаляйте папку после установки.
+4. Откройте в Chrome адрес `chrome://extensions`.
+5. Включите **Режим разработчика** в правом верхнем углу.
+6. Нажмите **Загрузить распакованное расширение** и выберите **папку, в которой лежит `manifest.json`**. После распаковки архива GitHub это обычно папка `Startpage-dashboard-main`.
+7. Откройте новую вкладку. Вместо стандартной страницы Chrome появится StartPage.
+
+Если Chrome пишет, что не нашёл `manifest.json`, выбрана внешняя папка. Откройте её и выберите внутреннюю папку с `manifest.json`, `app.js`, `styles.css` и `StartPage-dashboard-v2.html`.
+
+> GitHub хранит исходные файлы, а не устанавливает расширение автоматически. Пока расширение распространяется через загрузку папки в режиме разработчика. Публикации в Chrome Web Store ещё нет.
+
+## Как включить подсказки из истории
+
+1. На новой вкладке нажмите на строку **Поиск в Google**.
+2. В появившемся окне нажмите **Включить подсказки из истории Chrome**.
+3. Подтвердите запрос разрешения в Chrome.
+4. Теперь пустая строка покажет недавно посещённые страницы, а при вводе текста появятся совпадения из истории. **↑/↓** выбирают страницу, **Enter** открывает её, **Esc** закрывает список. Если ничего не выбрано, Enter запускает обычный поиск Google.
+
+Разрешение на историю **не выдаётся автоматически**. Chrome может описывать его как возможность читать и изменять историю просмотра, в том числе синхронизированную. StartPage использует только поиск по истории (`chrome.history.search`); код расширения не изменяет и не отправляет историю на сервер. Если не хотите выдавать разрешение, просто не включайте подсказки — поиск Google продолжит работать. Разрешение можно отозвать в настройках расширения Chrome.
+
+## Как убрать нижнюю полосу «StartPage Dashboard / Настроить Chrome»
+
+Полосу внизу добавляет **сам Chrome**. Она не является частью страницы StartPage.
+
+1. Откройте новую вкладку с StartPage.
+2. Нажмите **правой кнопкой мыши на нижней полосе**.
+3. Выберите **Скрыть нижний колонтитул на странице новой вкладки**.
+
+Другой путь: **Настроить Chrome** в правом нижнем углу → раздел **Нижний колонтитул** → выключить показ полосы. Настройка относится к текущему профилю Chrome; менять файлы расширения для этого не нужно.
+
+## Использование
+
+- **Поиск:** нажмите на строку, клавишу `/` или `Ctrl+K`. Поиск Google открывается в новой вкладке; выбранная подсказка истории открывает страницу.
+- **Виджеты:** кнопка **+ Виджеты** позволяет показать или скрыть карточки, выбрать фон, сбросить расположение и сохранить резервную копию настроек в JSON. Карточки можно перетаскивать; за угол — менять их размер.
+- **Закладки:** кнопка **+ Добавить** создаёт собственную ссылку. Это закладки самого StartPage, а не импорт закладок Chrome.
+- **Задачи, заметка, виджеты и тема:** сохраняются локально в профиле браузера. Резервную копию можно выгрузить и восстановить через окно виджетов.
+- **Погода:** данные поступают из Open-Meteo. Город можно поменять в карточке погоды.
+- **Акции:** AAPL, MSFT, NVDA и TSLA загружаются из Yahoo Finance. Котировки могут приходить с задержкой; в выходные и праздничные дни показываются последние доступные данные. Если сервис недоступен, StartPage показывает отсутствие данных, а не выдуманную цену.
+
+## Обновление
+
+Для обновления скачайте новую версию репозитория, распакуйте её **в ту же папку**, заменив файлы, затем откройте `chrome://extensions` и нажмите **Перезагрузить** на карточке StartPage Dashboard. Если вы выбрали новую папку вместо прежней, удалите старую установленную копию и загрузите новую, чтобы не получить две страницы новой вкладки.
+
+Перед переустановкой или очисткой данных браузера сохраните настройки через **+ Виджеты → Экспорт JSON**. Локальные данные привязаны к профилю Chrome и установленному расширению; при переустановке с другим идентификатором они могут не перенестись автоматически.
+
+## Файлы проекта
+
+| Файл | Назначение |
+| --- | --- |
+| `manifest.json` | Manifest V3, замена новой вкладки и необходимые разрешения. |
+| `StartPage-dashboard-v2.html` | Разметка страницы. |
+| `styles.css` | Темы, стеклянные поверхности и адаптивная сетка. |
+| `app.js` | Часы, поиск, виджеты, локальные настройки и запросы данных. |
+
+Для проверки кода в этом репозитории достаточно открыть файлы в любом текстовом редакторе. У расширения нет фонового сервиса и нет доступа ко всем сайтам: сетевые разрешения ограничены Open-Meteo и Yahoo Finance, а доступ к истории запрашивается отдельно.
+
+Официальные инструкции: [загрузка расширения из папки](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world/#load-an-unpacked-extension), [скрытие нижней полосы Chrome](https://support.google.com/chrome/answer/11032183), [API истории Chrome](https://developer.chrome.com/docs/extensions/reference/api/history).

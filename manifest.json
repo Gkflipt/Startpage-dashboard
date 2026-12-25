@@ -1,7 +1,13 @@
 {
   "manifest_version": 3,
   "name": "StartPage Dashboard",
-  "version": "1.0.0",
+  "version": "1.0.2",
+  "optional_permissions": ["history"],
+  "host_permissions": [
+    "https://api.open-meteo.com/*",
+    "https://geocoding-api.open-meteo.com/*",
+    "https://query1.finance.yahoo.com/*"
+  ],
   "description": "Персональная новая вкладка с часами, погодой, задачами, таймером Фокус, закладками и акциями.",
   "chrome_url_overrides": {
     "newtab": "StartPage-dashboard-v2.html"
